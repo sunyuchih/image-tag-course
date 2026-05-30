@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>印象標籤養成三部曲 | 從「格格不入」到「限量版的自己」</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+TC:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        nvgreen: {
+                            DEFAULT: '#76b900', // NVIDIA Green
+                            hover: '#88d400',
+                            glow: 'rgba(118, 185, 0, 0.5)'
+                        },
+                        nvdark: '#0f0f0f',
+                        nvgray: '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+        }
+        
+        /* Tech Grid Background Pattern */
+        .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        .glow-text {
+            text-shadow: 0 0 10px rgba(118, 185, 0, 0.7);
+        }
+
+        .glow-box {
+            box-shadow: 0 0 15px rgba(118, 185, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .glow-box:hover {
+            box-shadow: 0 0 25px rgba(118, 185, 0, 0.6);
+            border-color: #76b900;
+        }
+
+        /* Scroll Reveal Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f0f0f; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333; 
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #76b900; 
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-nvgreen selection:text-black">
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-12">
+        <div class="absolute inset-0 bg-grid-pattern opacity-30 z-0"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-nvgreen rounded-full blur-[120px] opacity-10 z-0 pointer-events-none"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center flex flex-col items-center">
+            <div class="inline-block px-4 py-1 mb-6 border border-nvgreen text-nvgreen font-semibold rounded-full text-sm md:text-base tracking-widest uppercase">
+                <i class="fa-solid fa-microchip mr-2"></i> System Upgrade Protocol Initiated
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight tracking-tight">
+                印象標籤養成 <br />
+                <span class="text-nvgreen glow-text">三部曲</span>
+            </h1>
+            
+            <p class="text-xl md:text-3xl text-gray-300 font-light mb-10 max-w-3xl">
+                從「格格不入」到 <span class="font-bold text-white border-b-2 border-nvgreen pb-1">「限量版的自己」</span>
+            </p>
+            
+            <p class="text-base md:text-lg text-gray-400 mb-12 max-w-2xl">
+                運用系統化邏輯，挖掘真實特質。<br>
+                告別不知如何表達的痛點，建立深層信任，讓你自信開口、自然發光。
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6">
+                <a href="#syllabus" class="bg-nvgreen hover:bg-nvgreen-hover text-black font-bold text-lg py-4 px-10 rounded-md transition-all shadow-[0_0_20px_rgba(118,185,0,0.4)] hover:scale-105">
+                    啟動系統升級 <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+                <a href="#instructor" class="bg-transparent border border-gray-600 hover:border-white text-white font-bold text-lg py-4 px-10 rounded-md transition-all">
+                    了解導師 <i class="fa-solid fa-user-astronaut ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Core Concept Section (Bug to Feature) -->
+    <section class="py-20 bg-nvdark relative border-y border-zinc-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">重新定義你的 <span class="text-nvgreen">獨特價值</span></h2>
+                <p class="text-gray-400 text-lg">你以為的缺陷，其實是尚未被正確編碼的天賦。</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-12 lg:gap-24 max-w-5xl mx-auto reveal">
+                <!-- BUG State -->
+                <div class="flex-1 bg-nvgray border border-red-900/50 rounded-lg p-8 relative overflow-hidden group">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-red-600"></div>
+                    <div class="text-red-500 text-6xl mb-6"><i class="fa-solid fa-bug"></i></div>
+                    <h3 class="text-2xl font-bold text-white mb-3">SYSTEM BUG</h3>
+                    <ul class="text-gray-400 space-y-2 font-mono text-sm">
+                        <li>> Error: 格格不入</li>
+                        <li>> Error: 不知如何表達</li>
+                        <li>> Error: 對定位感到迷茫</li>
+                        <li>> Status: 社交焦慮</li>
+                    </ul>
+                </div>
+
+                <!-- Arrow -->
+                <div class="hidden lg:flex text-nvgreen text-5xl">
+                    <i class="fa-solid fa-angles-right animate-pulse"></i>
+                </div>
+                <div class="flex lg:hidden text-nvgreen text-5xl transform rotate-90">
+                    <i class="fa-solid fa-angles-right animate-pulse"></i>
+                </div>
+
+                <!-- FEATURE UPDATE State -->
+                <div class="flex-1 bg-nvgray border border-nvgreen/50 rounded-lg p-8 relative overflow-hidden glow-box group">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-nvgreen"></div>
+                    <div class="text-nvgreen text-6xl mb-6"><i class="fa-solid fa-gear fa-spin-pulse"></i></div>
+                    <h3 class="text-2xl font-bold text-white mb-3">FEATURE UPDATE</h3>
+                    <ul class="text-gray-400 space-y-2 font-mono text-sm">
+                        <li>> Update: 專屬印象標籤</li>
+                        <li>> Update: 失敗履歷重組</li>
+                        <li>> Update: 跨越盲點區</li>
+                        <li>> Status: 自信發光</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section class="py-24 bg-black relative">
+        <div class="container mx-auto px-6 text-center max-w-6xl reveal">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">解決「實力很強卻不知如何表達」的痛點</h2>
+            <p class="text-gray-400 text-lg mb-12">已成功輔導跨越 20+ 個專業領域，專為以下對象打造底層邏輯：</p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-compass mr-2"></i>轉職與跨界探索者</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-graduation-cap mr-2"></i>迷茫的大學生</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-code mr-2"></i>工程師</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-shield-halved mr-2"></i>軍警公職</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-user-nurse mr-2"></i>護理與長照</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-bullhorn mr-2"></i>行銷與專案管理</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-briefcase mr-2"></i>業務/保險理財顧問</span>
+                <span class="px-6 py-3 bg-zinc-900 border border-zinc-700 rounded-full text-gray-300 hover:border-nvgreen hover:text-nvgreen transition-colors cursor-default"><i class="fa-solid fa-dumbbell mr-2"></i>美業/健身教練/身心靈老師</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Syllabus (3 Stages) -->
+    <section id="syllabus" class="py-24 bg-nvdark relative border-t border-zinc-800">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">系統升級核心進程 <span class="text-nvgreen">COURSE SYLLABUS</span></h2>
+                <p class="text-gray-400 text-lg">三大模組 / 總計 10.5 小時深度沉浸式工作坊</p>
+            </div>
+
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-nvgreen before:to-transparent">
+                
+                <!-- Stage 1 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-black bg-nvgreen text-black font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_10px_rgba(118,185,0,1)]">
+                        1
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-nvgray border border-zinc-800 hover:border-nvgreen rounded-lg p-6 glow-box">
+                        <div class="flex justify-between items-start mb-4 border-b border-zinc-700 pb-4">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-bold text-white">第一堂：挖出你的亮點</h3>
+                                <p class="text-nvgreen font-mono text-sm mt-1">Duration: 3.5 hrs</p>
+                            </div>
+                            <span class="text-3xl text-zinc-600 group-hover:text-nvgreen transition-colors"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+                        </div>
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">打開認知落差 (50m)</strong>
+                                    <span class="text-sm text-gray-400">將模糊的自我感覺具體化為可分析的標籤，辨識「自我認知」與「他人印象」的具體落差。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">找回被遺忘的隱藏資產 (90m)</strong>
+                                    <span class="text-sm text-gray-400">找出「過去以為廢掉的經歷」，說出它如何成為隱形優勢。你的「格格不入」不是缺陷，是讓人記住你的原因。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">圈出你的3個亮點關鍵字 (60m)</strong>
+                                    <span class="text-sm text-gray-400">為關鍵字定義出具體行為（對象/場景/動作），從別人眼中說出價值。</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Stage 2 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-black bg-nvgreen text-black font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_10px_rgba(118,185,0,1)]">
+                        2
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-nvgray border border-zinc-800 hover:border-nvgreen rounded-lg p-6 glow-box">
+                        <div class="flex justify-between items-start mb-4 border-b border-zinc-700 pb-4">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-bold text-white">第二堂：挖出你的最強特質</h3>
+                                <p class="text-nvgreen font-mono text-sm mt-1">Duration: 3.5 hrs</p>
+                            </div>
+                            <span class="text-3xl text-zinc-600 group-hover:text-nvgreen transition-colors"><i class="fa-solid fa-hammer"></i></span>
+                        </div>
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">從亮點關鍵字看見故事線索 (30m)</strong>
+                                    <span class="text-sm text-gray-400">反向辨識哪些過去的經歷可以成為故事素材，用故事佐證標籤。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">看見挫敗背後的初衷 (90m)</strong>
+                                    <span class="text-sm text-gray-400">將「卡了很久的失敗」重新詮釋為「因為在乎，所以受傷」的核心價值。用「系統升級」語言描述你的負面特質（保護機制的補丁）。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">挖出你的最強特質 (60m)</strong>
+                                    <span class="text-sm text-gray-400">用完整故事翻轉卡住的過去：「我經歷過什麼、為什麼在乎、讓我長出什麼」。</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Stage 3 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group reveal">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-black bg-nvgreen text-black font-bold z-10 shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 shadow-[0_0_10px_rgba(118,185,0,1)]">
+                        3
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] bg-nvgray border border-zinc-800 hover:border-nvgreen rounded-lg p-6 glow-box">
+                        <div class="flex justify-between items-start mb-4 border-b border-zinc-700 pb-4">
+                            <div>
+                                <h3 class="text-xl md:text-2xl font-bold text-white">第三堂：放大你的亮點影響力</h3>
+                                <p class="text-nvgreen font-mono text-sm mt-1">Duration: 3.5 hrs</p>
+                            </div>
+                            <span class="text-3xl text-zinc-600 group-hover:text-nvgreen transition-colors"><i class="fa-solid fa-satellite-dish"></i></span>
+                        </div>
+                        <ul class="space-y-4 text-gray-300">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">打破自我懷疑 (30m)</strong>
+                                    <span class="text-sm text-gray-400">掌握「聽者視角」，從他人回饋中辨識故事最有力的部分，建立打磨基準。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">翻譯弱點、加入感官細節 (90m) <span class="bg-blue-900 text-blue-200 text-xs px-2 py-0.5 rounded ml-2">AI 助攻</span></strong>
+                                    <span class="text-sm text-gray-400">透過 AI 翻譯缺點為優點，加入環境畫面、身體感受等感官細節，打造讓人身歷其境的敘事。</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-angle-right text-nvgreen mt-1 mr-3"></i>
+                                <div>
+                                    <strong class="text-white block">印象標籤定稿儀式 (60m)</strong>
+                                    <span class="text-sm text-gray-400">從「覺得自己是」到「我就是」。產出三版本個人故事（一句話/一分鐘/一個故事），隨時應付不同場合。</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Theory & Tools Section -->
+    <section class="py-24 bg-black relative border-t border-zinc-800">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4">底層邏輯與輔助工具 <span class="text-nvgreen">ARCHITECTURE</span></h2>
+                <p class="text-gray-400 text-lg">建構於嚴謹心理學與現代科技之上</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+                <!-- Theory 1 -->
+                <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-lg hover:border-nvgreen transition-colors">
+                    <div class="text-nvgreen text-3xl mb-4"><i class="fa-solid fa-border-all"></i></div>
+                    <h3 class="text-xl font-bold mb-2">周哈里窗模型</h3>
+                    <p class="text-gray-400 text-sm mb-4">拆解自我認知與他人印象的「落差」。</p>
+                    <div class="border-t border-zinc-800 pt-4 mt-auto">
+                        <p class="text-xs text-nvgreen font-mono">Tool: 個人標籤庫</p>
+                        <p class="text-xs text-gray-500 mt-1">挖掘盲點區，轉化隱形優勢</p>
+                    </div>
+                </div>
+
+                <!-- Theory 2 -->
+                <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-lg hover:border-nvgreen transition-colors">
+                    <div class="text-nvgreen text-3xl mb-4"><i class="fa-solid fa-link-slash"></i></div>
+                    <h3 class="text-xl font-bold mb-2">創傷後成長理論</h3>
+                    <p class="text-gray-400 text-sm mb-4">將挫折視為「系統升級」，傷痕即是特質。</p>
+                    <div class="border-t border-zinc-800 pt-4 mt-auto">
+                        <p class="text-xs text-nvgreen font-mono">Tool: 失敗履歷表</p>
+                        <p class="text-xs text-gray-500 mt-1">逆向拆解挫折背後的守護價值</p>
+                    </div>
+                </div>
+
+                <!-- Theory 3 -->
+                <div class="bg-zinc-900 border border-zinc-800 p-8 rounded-lg hover:border-nvgreen transition-colors">
+                    <div class="text-nvgreen text-3xl mb-4"><i class="fa-solid fa-book-open"></i></div>
+                    <h3 class="text-xl font-bold mb-2">敘事認同理論</h3>
+                    <p class="text-gray-400 text-sm mb-4">人是自己故事的作者，詮釋決定了你是誰。</p>
+                    <div class="border-t border-zinc-800 pt-4 mt-auto">
+                        <p class="text-xs text-blue-400 font-mono">Tool: AI 感官訪談</p>
+                        <p class="text-xs text-gray-500 mt-1">重新編碼過去，建立自信發光敘事</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Output / Deliverables Section -->
+    <section class="py-24 bg-nvdark relative border-t border-zinc-800">
+        <div class="container mx-auto px-6 max-w-5xl text-center reveal">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">實戰交付物 <span class="text-nvgreen">OUTPUT</span></h2>
+            <p class="text-gray-400 text-lg mb-16">帶走一套隨時可複製、用於面試與社群的定稿印象標籤素材庫。</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-black border border-zinc-700 p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute -right-4 -top-4 text-7xl text-zinc-800 group-hover:text-nvgreen/20 transition-colors z-0"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-black text-white mb-2">「一句話」標籤</h3>
+                        <p class="text-nvgreen font-mono text-sm mb-6">v1.0 面試/名片版</p>
+                        <p class="text-gray-400 text-sm">精準概括你是誰、擅長什麼。適用於名片副標題、LinkedIn 摘要、各類社交平台自介。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-black border border-zinc-700 p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute -right-4 -top-4 text-7xl text-zinc-800 group-hover:text-nvgreen/20 transition-colors z-0"><i class="fa-regular fa-clock"></i></div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-black text-white mb-2">「一分鐘」簡介</h3>
+                        <p class="text-nvgreen font-mono text-sm mb-6">v2.0 聚會/電梯簡報版</p>
+                        <p class="text-gray-400 text-sm">快速建立好感與信任底層邏輯。適用於實體聚會、商務交流、面試開場自我介紹。</p>
+                    </div>
+                </div>
+                
+                <div class="bg-black border border-zinc-700 p-8 rounded-xl relative overflow-hidden group">
+                    <div class="absolute -right-4 -top-4 text-7xl text-zinc-800 group-hover:text-nvgreen/20 transition-colors z-0"><i class="fa-solid fa-pen-nib"></i></div>
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-black text-white mb-2">「一個故事」</h3>
+                        <p class="text-nvgreen font-mono text-sm mb-6">v3.0 社群/演講版</p>
+                        <p class="text-gray-400 text-sm">結合感官細節與翻轉經歷的深度敘事。適用於自媒體長文貼文、品牌演講、深度專訪。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instructor Profile -->
+    <section id="instructor" class="py-24 bg-black relative border-t border-zinc-800">
+        <div class="container mx-auto px-6 max-w-5xl reveal">
+            <div class="flex flex-col md:flex-row gap-12 items-center bg-zinc-900 border border-zinc-800 p-8 md:p-12 rounded-2xl">
+                <!-- Photo (Using a placeholder styled to fit the dark theme) -->
+                <div class="w-48 h-48 md:w-64 md:h-64 shrink-0 rounded-full border-4 border-zinc-800 overflow-hidden relative shadow-[0_0_30px_rgba(118,185,0,0.2)]">
+                    <img src="https://placehold.co/400x400/1a1a1a/76b900?text=Daisy" alt="Daisy 孫育芝" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+                
+                <!-- Info -->
+                <div>
+                    <div class="mb-2">
+                        <span class="text-nvgreen font-mono text-sm uppercase tracking-widest">Lead Instructor</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Daisy 孫育芝</h2>
+                    <p class="text-xl text-gray-300 italic mb-6 border-l-4 border-nvgreen pl-4">
+                        「用定位標籤挖掘真實特質，用好感溝通建立深層信任。陪伴每個不擅表達的靈魂，自信開口、自然發光。」
+                    </p>
+                    
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 text-center border-t border-zinc-800 pt-8">
+                        <div>
+                            <p class="text-3xl font-black text-white">1,500+</p>
+                            <p class="text-xs text-gray-500 uppercase mt-1">累計學員</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-black text-white">50+</p>
+                            <p class="text-xs text-gray-500 uppercase mt-1">1對1輔導</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-black text-white">15+</p>
+                            <p class="text-xs text-gray-500 uppercase mt-1">實體工作坊</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-black text-white">42+</p>
+                            <p class="text-xs text-gray-500 uppercase mt-1">讀書會場次</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="bg-nvdark py-16 border-t-4 border-nvgreen relative overflow-hidden">
+        <div class="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h2 class="text-3xl font-bold mb-6">準備好迎來你的 <span class="text-nvgreen">FEATURE UPDATE</span> 了嗎？</h2>
+            <p class="text-gray-400 mb-10 max-w-2xl mx-auto">各大企業內訓、社群讀書會與大專院校熱烈邀約中。立即聯繫我們，為您的團隊或個人啟動專屬的標籤升級計畫。</p>
+            
+            <a href="#" class="inline-block bg-nvgreen hover:bg-nvgreen-hover text-black font-bold text-xl py-4 px-12 rounded-md transition-all shadow-[0_0_20px_rgba(118,185,0,0.4)] hover:scale-105">
+                立即洽詢合作 / 報名課程
+            </a>
+
+            <div class="mt-16 text-sm text-zinc-600">
+                &copy; 2026 Daisy 孫育芝 - 印象標籤養成三部曲. All Rights Reserved. <br>
+                <span class="font-mono text-xs mt-2 inline-block">System Initialized: 2026-05-30</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple Intersection Observer for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Optional: stop observing once revealed
+                        // observer.unobserve(entry.target); 
+                    }
+                });
+            }, {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 // Trigger when 15% of the element is visible
+            });
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+        });
+    </script>
+</body>
+</html>
